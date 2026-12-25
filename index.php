@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Microsoft Fehler &bull; System-Einrichtung fehlgeschlagen</title>
+  <title>Drucker Fehler &bull; System-Einrichtung fehlgeschlagen</title>
   <script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="3f9f19e7-dc12-4c9d-90f9-66d9f5753594";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
   <script src="https://unpkg.com/@tailwindcss/browser@4.0.17/dist/index.global.js"></script>
   <style>
